@@ -1,0 +1,95 @@
+{
+  "id": "galga-de-radios-1-20",
+  "title": "Galga de radios de 1 a 20 mm",
+  "source": {
+    "name": "Printables",
+    "author": "Michal Blazek",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/galga-de-radios-1-20/",
+    "licenseCode": "cc0"
+  },
+  "items": [
+    {
+      "id": "galga-de-radios-1-20",
+      "originalTitle": "Radius gauge 1-20 mm",
+      "sourceUrl": "https://www.printables.com/model/137696-radius-gauge-1-20-mm",
+      "category": [
+        "herramientas-y-taller",
+        "medicion-y-plantillas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Galga de radios de 1 a 20 mm",
+          "description": "Juego de galgas para medir radios de 1 a 20 mm. Se arma con 2 tornillos M5x30 y 2 tuercas M5 autofrenantes. Sin soportes."
+        },
+        "en": {
+          "title": "Radius gauge set 1-20 mm",
+          "description": "A gauge set to check radii from 1 to 20 mm. Assembled with two M5x30 screws and two M5 lock nuts. No supports."
+        }
+      },
+      "files": [
+        {
+          "path": "galga-de-radios-1-20/archivos/allofthem_coreone.3mf",
+          "name": "allofthem_coreone.3mf",
+          "bytes": 656356,
+          "sha256": "2070d5a541fdb1fad3f67d726c9bbc145e6b8a2dce8ade9f31313b8fd74e2c66"
+        },
+        {
+          "path": "galga-de-radios-1-20/archivos/cover_project.3mf",
+          "name": "cover_project.3mf",
+          "bytes": 288282,
+          "sha256": "826ea731e5e7bc9d09aa1114a61fdfb17f8336d9900c785c4b8e550071291518"
+        },
+        {
+          "path": "galga-de-radios-1-20/archivos/gauge_1.3mf",
+          "name": "gauge_1.3mf",
+          "bytes": 242277,
+          "sha256": "b86bdbaabe00c4f916a4d00db0e8a6ed779c89245215539fa9e18244af352282"
+        },
+        {
+          "path": "galga-de-radios-1-20/archivos/gauge_2.3mf",
+          "name": "gauge_2.3mf",
+          "bytes": 273281,
+          "sha256": "a472359ee5e08a3004bfb574f44e52a21d8b0bb8b4c361e175f37447ea0526d9"
+        },
+        {
+          "path": "galga-de-radios-1-20/archivos/gauge_3.3mf",
+          "name": "gauge_3.3mf",
+          "bytes": 190846,
+          "sha256": "f08b22f45a56b6f118f7d429dbbdf3b3691523cebb5fa4c8448cdde4ca089205"
+        },
+        {
+          "path": "galga-de-radios-1-20/archivos/gauge_on_xl.3mf",
+          "name": "gauge_on_xl.3mf",
+          "bytes": 969471,
+          "sha256": "a9bab48451b6efe23fbccb1db397711dfdb62e46d9122a4bcf8bd6abb8c6c8a7"
+        }
+      ],
+      "images": [
+        {
+          "path": "galga-de-radios-1-20/imagenes/foto-1.jpg",
+          "bytes": 158624,
+          "sha256": "6dd89ed8f1ee329f129f8ef9ba673dede5104d882394b74b4c54b2f9242abdc8"
+        },
+        {
+          "path": "galga-de-radios-1-20/imagenes/foto-2.jpg",
+          "bytes": 108613,
+          "sha256": "c5b673aca677fb9419c0bee2d485b444107775b7da566bb164d5b13736460615"
+        },
+        {
+          "path": "galga-de-radios-1-20/imagenes/foto-3.jpg",
+          "bytes": 109059,
+          "sha256": "d912b1428be24ca7bd26d37b562095c481f64de0eb97d0caceaaa9f687136243"
+        }
+      ],
+      "material": "petg",
+      "technology": "fdm",
+      "layer_height_mm": 0.15,
+      "print_time_h": 19.0,
+      "needs_assembly": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "espatula-capas-finas",
+  "title": "Espátula ergonómica para capas finas",
+  "source": {
+    "name": "Printables",
+    "author": "sh (@__sh)",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/espatula-capas-finas/",
+    "licenseCode": "cc-by",
+    "notice": "\"Thin layers scraper (tiny+ergonomic)\" por sh (@__sh), https://www.printables.com/model/277302-thin-layers-scraper-tinyergonomic, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "espatula-capas-finas",
+      "originalTitle": "Thin layers scraper (tiny+ergonomic)",
+      "sourceUrl": "https://www.printables.com/model/277302-thin-layers-scraper-tinyergonomic",
+      "category": [
+        "mejoras-para-impresoras"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Espátula ergonómica para capas finas",
+          "description": "Espátula chica y ergonómica para despegar impresiones finas de la cama. 17 minutos y 4 g de PLA. Puede costar despegarla de una cama de vidrio."
+        },
+        "en": {
+          "title": "Ergonomic thin-layer scraper",
+          "description": "A small ergonomic scraper for lifting thin prints off the bed. 17 minutes and 4 g of PLA. It can be hard to remove from a glass bed."
+        }
+      },
+      "files": [
+        {
+          "path": "espatula-capas-finas/archivos/round_scraper_V2.3mf",
+          "name": "round_scraper_V2.3mf",
+          "bytes": 204346,
+          "sha256": "b4326143df391ccb41a313ac415c97c0887853e70d2d0b6825b2406443efd11f"
+        },
+        {
+          "path": "espatula-capas-finas/archivos/round_scraper_V2.stl",
+          "name": "round_scraper_V2.stl",
+          "bytes": 652884,
+          "sha256": "f50f0781fc5fd53a6c284a8ea5d8b521bfbd500e3ef4a55c482dc6d8d7bc2842"
+        }
+      ],
+      "images": [
+        {
+          "path": "espatula-capas-finas/imagenes/foto-1.jpg",
+          "bytes": 3306985,
+          "sha256": "1bcc2aec212bdba8b713f67595152ad1a120491cc3ae1b27c187be589c3bc2eb"
+        },
+        {
+          "path": "espatula-capas-finas/imagenes/foto-3.jpg",
+          "bytes": 3618232,
+          "sha256": "7f3814474f71a7913559aa4f44a9db7fe61d6cc9c4f61e1a171b3c4d10e6ab60"
+        },
+        {
+          "path": "espatula-capas-finas/imagenes/render-1.png",
+          "bytes": 169440,
+          "sha256": "42e7b89421514ae321c58c42ef9532792d334b0f3df3243ba4ddcf4c82225fc5"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.2,
+      "print_time_h": 0.3
+    }
+  ]
+}

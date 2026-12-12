@@ -1,0 +1,146 @@
+{
+  "id": "pinza-reforzada",
+  "title": "Pinza reforzada en cinco tamaños",
+  "source": {
+    "name": "Printables",
+    "author": "squinn",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/pinza-reforzada/",
+    "licenseCode": "cc-by",
+    "notice": "\"Strong Printable Clamp\" por squinn, https://www.printables.com/model/839279-strong-printable-clamp, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "pinza-reforzada",
+      "originalTitle": "Strong Printable Clamp",
+      "sourceUrl": "https://www.printables.com/model/839279-strong-printable-clamp",
+      "category": [
+        "herramientas-y-taller",
+        "herramientas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Pinza reforzada en cinco tamaños",
+          "description": "Pinza imprimible de alta fuerza en cinco tamaños, con aperturas de 3 a 10 cm. Se imprime sin soportes."
+        },
+        "en": {
+          "title": "Strong printable clamp, five sizes",
+          "description": "A strong printable clamp in five sizes, with openings from 3 to 10 cm. Prints without supports."
+        }
+      },
+      "files": [
+        {
+          "path": "pinza-reforzada/archivos/jumbo-foot.stl",
+          "name": "jumbo-foot.stl",
+          "bytes": 488184,
+          "sha256": "a1b63574e277048dd20e509f2c3025a158186d24515f519e4f7ba4e6047cba2c"
+        },
+        {
+          "path": "pinza-reforzada/archivos/jumbo-frame.stl",
+          "name": "jumbo-frame.stl",
+          "bytes": 647884,
+          "sha256": "b5525bb7d6dcdbca746d8b63ad64b743b0d886fa9dee930f5b835150b183e80b"
+        },
+        {
+          "path": "pinza-reforzada/archivos/jumbo-screw.stl",
+          "name": "jumbo-screw.stl",
+          "bytes": 1311084,
+          "sha256": "29f5fd21fe3bf5d6e40bcf8c08e667c773d9b673e7a26142e9460b28e588322f"
+        },
+        {
+          "path": "pinza-reforzada/archivos/large-foot.stl",
+          "name": "large-foot.stl",
+          "bytes": 509684,
+          "sha256": "d42acd90ef7224eac21f282c3085741e9e159def0834c550ae3d71dbed481397"
+        },
+        {
+          "path": "pinza-reforzada/archivos/large-frame.stl",
+          "name": "large-frame.stl",
+          "bytes": 610684,
+          "sha256": "61c0d91fde422bb6f4ec484751fc9f3dbf20a05618503a95f100ee500a8a3eeb"
+        },
+        {
+          "path": "pinza-reforzada/archivos/large-screw.stl",
+          "name": "large-screw.stl",
+          "bytes": 1011284,
+          "sha256": "f97d5331e74b7b95a28edbe00100582651b72f700a22f05e12b3eca61830fee4"
+        },
+        {
+          "path": "pinza-reforzada/archivos/medium-foot.stl",
+          "name": "medium-foot.stl",
+          "bytes": 571884,
+          "sha256": "fc20f30fae7eab62986dac0d37fab9c7d759da0e27cf278db7d9acf2860fd5a2"
+        },
+        {
+          "path": "pinza-reforzada/archivos/medium-frame.stl",
+          "name": "medium-frame.stl",
+          "bytes": 588184,
+          "sha256": "6d3d2fa8d62adf9fa3c98455040444f0b8759decff596df13b91e78068552181"
+        },
+        {
+          "path": "pinza-reforzada/archivos/medium-screw.stl",
+          "name": "medium-screw.stl",
+          "bytes": 825084,
+          "sha256": "cb3ec2143683768cc1bf9641ab5b9e60cd336fbf0811dad8b2c90e5c286bd6d6"
+        },
+        {
+          "path": "pinza-reforzada/archivos/mini-foot.stl",
+          "name": "mini-foot.stl",
+          "bytes": 438284,
+          "sha256": "e83f67a28abe1c9fb6cf16421770b1161aa7c775daeaaabfb69215e1fbb3637f"
+        },
+        {
+          "path": "pinza-reforzada/archivos/mini-frame.stl",
+          "name": "mini-frame.stl",
+          "bytes": 641084,
+          "sha256": "824d086e3c7f70be5100846c2ca88c1e26e1689c486e7129f4b9204355085c83"
+        },
+        {
+          "path": "pinza-reforzada/archivos/mini-screw.stl",
+          "name": "mini-screw.stl",
+          "bytes": 705984,
+          "sha256": "3957666c8c9c6f1e3829ff86bc833b2cc00dd13c1b2f3e572c2effb6a926ad33"
+        },
+        {
+          "path": "pinza-reforzada/archivos/small-foot.stl",
+          "name": "small-foot.stl",
+          "bytes": 544484,
+          "sha256": "ee1526d82ac9fd6c566153c6b33e9842ebbce49f8c3bc82a8284925192eb8e84"
+        },
+        {
+          "path": "pinza-reforzada/archivos/small-frame.stl",
+          "name": "small-frame.stl",
+          "bytes": 690084,
+          "sha256": "2327eb525cd39800e937f2f524897122ed42d8641ef9d92c83f9f87b202db829"
+        },
+        {
+          "path": "pinza-reforzada/archivos/small-screw.stl",
+          "name": "small-screw.stl",
+          "bytes": 730584,
+          "sha256": "7f36399dd909ccff9ac39faf2c9bf11c9ed6c2a731611d82bdcb6860eb32c310"
+        }
+      ],
+      "images": [
+        {
+          "path": "pinza-reforzada/imagenes/foto-1.jpg",
+          "bytes": 3064389,
+          "sha256": "b6634f577e2cce5932d6103ea9f3dd1002df331e0faebc18da358adf4e46ca83"
+        },
+        {
+          "path": "pinza-reforzada/imagenes/foto-2.jpg",
+          "bytes": 3414385,
+          "sha256": "0f3518cb73dade624ac612b513c30dc3e69fdb0f4f60be67aee57699b63f2c7a"
+        },
+        {
+          "path": "pinza-reforzada/imagenes/foto-3.jpg",
+          "bytes": 3355358,
+          "sha256": "c5fce9e04710b20cce8ce92dd666ba2df36f23a37239c30f866033ab11836940"
+        }
+      ],
+      "technology": "fdm"
+    }
+  ]
+}

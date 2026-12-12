@@ -1,0 +1,77 @@
+{
+  "id": "pinza-de-precision-plegable",
+  "title": "Pinza de precisión plegable",
+  "source": {
+    "name": "Printables",
+    "author": "M4NU",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/pinza-de-precision-plegable/",
+    "licenseCode": "cc-by",
+    "notice": "\"Precision Tweezers v2 - 3D Folding\" por M4NU, https://www.printables.com/model/83864-precision-tweezers-v2-3d-folding, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "pinza-de-precision-plegable",
+      "originalTitle": "Precision Tweezers v2 - 3D Folding",
+      "sourceUrl": "https://www.printables.com/model/83864-precision-tweezers-v2-3d-folding",
+      "category": [
+        "herramientas-y-taller",
+        "medicion-y-plantillas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Pinza de precisión plegable",
+          "description": "Pinza de precisión que se imprime plana y se pliega. Incluye archivos con pernos más grandes para quien los necesite. 59 minutos y 9 g de PLA."
+        },
+        "en": {
+          "title": "Folding precision tweezers",
+          "description": "Precision tweezers that print flat and fold. Includes larger-pin files for anyone who needs them. 59 minutes and 9 g of PLA."
+        }
+      },
+      "files": [
+        {
+          "path": "pinza-de-precision-plegable/archivos/Precision Tweezers v2 BigPins.stl",
+          "name": "Precision Tweezers v2 BigPins.stl",
+          "bytes": 153284,
+          "sha256": "4d03bfa8c703210f5d7e0a3a48999852deffe6960b4e496c1cf333ee9bec9bf0"
+        },
+        {
+          "path": "pinza-de-precision-plegable/archivos/Precision Tweezers v2 Project.3mf",
+          "name": "Precision Tweezers v2 Project.3mf",
+          "bytes": 86215,
+          "sha256": "40546c6f3d4f2bf45a96458c91db66aa34c7f98ab38d67d3a794a1da5779187b"
+        },
+        {
+          "path": "pinza-de-precision-plegable/archivos/Precision Tweezers v2.stl",
+          "name": "Precision Tweezers v2.stl",
+          "bytes": 153284,
+          "sha256": "1bf36d606de95829ef5646a9b1579662215609519a6dc2bb2597b69cfefef595"
+        }
+      ],
+      "images": [
+        {
+          "path": "pinza-de-precision-plegable/imagenes/foto-1.jpg",
+          "bytes": 7272890,
+          "sha256": "c2e09b0aa1f759308f3d0a5ffa75b5e0e2c610b1988dd0b712d933390efe71fb"
+        },
+        {
+          "path": "pinza-de-precision-plegable/imagenes/foto-2.jpg",
+          "bytes": 5619412,
+          "sha256": "3d4d3724304235788eb7065afd9bb6afebd2b9c2f4b54fd680e4e08f6f995e78"
+        },
+        {
+          "path": "pinza-de-precision-plegable/imagenes/foto-3.jpg",
+          "bytes": 5219770,
+          "sha256": "c787b7704aec38449a0235536e4472f3405d7c6b1324e9a464a2af7b9fbd24dd"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.2,
+      "print_time_h": 1.0
+    }
+  ]
+}

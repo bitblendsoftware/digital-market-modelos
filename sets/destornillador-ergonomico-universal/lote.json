@@ -1,0 +1,114 @@
+{
+  "id": "destornillador-ergonomico-universal",
+  "title": "Mango ergonómico para destornillador",
+  "source": {
+    "name": "Printables",
+    "author": "Konstantin Radchenko",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/destornillador-ergonomico-universal/",
+    "licenseCode": "cc-by",
+    "notice": "\"Universal ergonomic screwdriver\" por Konstantin Radchenko, https://www.printables.com/model/1269971-universal-ergonomic-screwdriver, bajo licencia CC BY 4.0. Archivos sin modificar. Basado en \"Drill Holder\" por Sisul, https://www.printables.com/model/182480-drill-holder, CC BY 4.0."
+  },
+  "items": [
+    {
+      "id": "destornillador-ergonomico-universal",
+      "originalTitle": "Universal ergonomic screwdriver",
+      "sourceUrl": "https://www.printables.com/model/1269971-universal-ergonomic-screwdriver",
+      "category": [
+        "herramientas-y-taller",
+        "herramientas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Mango ergonómico para destornillador",
+          "description": "Mango ergonómico universal que usa puntas y hojas metálicas. Se recomienda PLA o PETG, 3 a 4 paredes y 25 a 40 % de relleno."
+        },
+        "en": {
+          "title": "Universal ergonomic screwdriver handle",
+          "description": "A universal ergonomic handle that takes metal bits and blades. PLA or PETG with 3 to 4 walls and 25 to 40% infill is recommended."
+        }
+      },
+      "files": [
+        {
+          "path": "destornillador-ergonomico-universal/archivos/1mm-collet.stl",
+          "name": "1mm-collet.stl",
+          "bytes": 110784,
+          "sha256": "0bbd54d2f5477016e5c11eb41eac976909686ac40d27627b0892e016f3055ce4"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/2mm-collet.stl",
+          "name": "2mm-collet.stl",
+          "bytes": 114584,
+          "sha256": "32c1a74bb732f720fec27169b52ce016bce19d8547eb84249cd772eb9360762b"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/4mm-collet.stl",
+          "name": "4mm-collet.stl",
+          "bytes": 104584,
+          "sha256": "01603941713eea4294bdcdc2e7fb3ac6f18aa56991b899b14cbce370a611ebc2"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/6mm-collet.stl",
+          "name": "6mm-collet.stl",
+          "bytes": 125784,
+          "sha256": "b110bce47d978dbc10d8d130ada6ac496b9e4dd1f0a4387359c94597eec4397e"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/a1-mini-universal-ergonomic-holder.3mf",
+          "name": "a1-mini-universal-ergonomic-holder.3mf",
+          "bytes": 1662133,
+          "sha256": "32a399986f4affac423bee11452495d9f2fa4c4a711cc7fc53fed445a7d3a47d"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/clumpnut.stl",
+          "name": "clumpnut.stl",
+          "bytes": 666084,
+          "sha256": "469a48bcee03072bf257e5d2d5300b555befad88727eca3f1bfc1e392113e56c"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/jig-saw-collet.stl",
+          "name": "jig-saw-collet.stl",
+          "bytes": 110584,
+          "sha256": "c7284424c25846f19636105adbc38369674f0bff17d87d9d994a45475ac686d5"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/turnejector.stl",
+          "name": "turnejector.stl",
+          "bytes": 403584,
+          "sha256": "0b7c5ae134b28eaa0ccffcc0f3f531c4b9dfb3c311f78dfe8bd3e9c9eff870d3"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/archivos/universal-ergonomic-holder.stl",
+          "name": "universal-ergonomic-holder.stl",
+          "bytes": 4309384,
+          "sha256": "cdbd9c226197aa012d0e57d790c3bd14b0395bb6e6b94e68a84913f0e0bc77a6"
+        }
+      ],
+      "images": [
+        {
+          "path": "destornillador-ergonomico-universal/imagenes/foto-1.jpg",
+          "bytes": 232019,
+          "sha256": "a12775b5d3b25a5c212c09a570fb777d43fec5b53eaf6fafbe694c536afe9252"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/imagenes/foto-2.jpg",
+          "bytes": 216290,
+          "sha256": "acafadaf52c8d4f97b60e9b0136d0458aeb6f60b7d0c508079b78c00d4a27b88"
+        },
+        {
+          "path": "destornillador-ergonomico-universal/imagenes/foto-3.jpg",
+          "bytes": 1245896,
+          "sha256": "d6eb28838da528e4ea7e2bc1f4805180ac5d6f3b8fc487ab0b655cd3e0e7b78e"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.2,
+      "infill_percent": 30,
+      "needs_assembly": true
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "portabrocas-manual",
+  "title": "Portabrocas manual con pinzas",
+  "source": {
+    "name": "Printables",
+    "author": "Sisul (@Sisul_258641)",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/portabrocas-manual/",
+    "licenseCode": "cc-by",
+    "notice": "\"Drill Holder\" por Sisul (@Sisul_258641), https://www.printables.com/model/182480-drill-holder, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "portabrocas-manual",
+      "originalTitle": "Drill Holder",
+      "sourceUrl": "https://www.printables.com/model/182480-drill-holder",
+      "category": [
+        "herramientas-y-taller",
+        "herramientas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Portabrocas manual con pinzas",
+          "description": "Mango para sujetar brocas y piezas redondas de 2,5 a 10 mm, de a 0,5 mm, con pinzas intercambiables y expulsor. El autor avisa que desde unos 6 mm la sujeción puede no alcanzar."
+        },
+        "en": {
+          "title": "Hand drill holder with collets",
+          "description": "A handle that holds twist drills and round parts from 2.5 to 10 mm in 0.5 mm steps, with swappable collets and an ejector. The author warns grip may not be enough from about 6 mm up."
+        }
+      },
+      "files": [
+        {
+          "path": "portabrocas-manual/archivos/clamping__nut.stl",
+          "name": "clamping__nut.stl",
+          "bytes": 681184,
+          "sha256": "e335a9a08ca20707515b4b4e62127bdee186175e4b45b01169d35cb9f3faea77"
+        },
+        {
+          "path": "portabrocas-manual/archivos/collet_d10.stl",
+          "name": "collet_d10.stl",
+          "bytes": 270084,
+          "sha256": "fc88ce1e39f0dd0528bae1091b10bc485084e0a8c4d2c47ec1007697e4022217"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d2.5.stl",
+          "name": "Collet_d2.5.stl",
+          "bytes": 149884,
+          "sha256": "7184363825780ba48bedab3c62d38f2ccc1e555bf97753998659129a0cda408a"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d3.0.stl",
+          "name": "Collet_d3.0.stl",
+          "bytes": 179884,
+          "sha256": "3e8661e18848bef6dccbc4165762378df6503400a7df854fb8036cacd9f34518"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d3.5.stl",
+          "name": "Collet_d3.5.stl",
+          "bytes": 162984,
+          "sha256": "935e5bb01af2f8896ceb59f75165eb6e7e39a4d96507c17597bbb09781af3740"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d4.0.stl",
+          "name": "Collet_d4.0.stl",
+          "bytes": 121984,
+          "sha256": "ba97651c02f229087ef638cb3f173bbf9ef0393557c6d46853c58a108d0d8ab1"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d4.5.stl",
+          "name": "Collet_d4.5.stl",
+          "bytes": 116784,
+          "sha256": "84c2e1ed6ceded1bc10981bd049dc91137d6c54d5a66631be5368f288bbc0692"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d5.0.stl",
+          "name": "Collet_d5.0.stl",
+          "bytes": 150084,
+          "sha256": "005135a517606f3b7bcf23c69f0bda0d98fb8060a410a7dfaa62fd0d3af3cd10"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d5.5.stl",
+          "name": "Collet_d5.5.stl",
+          "bytes": 145284,
+          "sha256": "0b42d209701ad172d95452bc6bbeff7cbc569e49b99cff273a7001654b7f7b20"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d6.0.stl",
+          "name": "Collet_d6.0.stl",
+          "bytes": 170384,
+          "sha256": "281d9c6577d6e8d32b6b1300766dbc9221e2416990cb43f840e5ce54b084c7ac"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d6.5.stl",
+          "name": "Collet_d6.5.stl",
+          "bytes": 164684,
+          "sha256": "1b9c1f8d9199ac8df38deb43d78db0e9804c682d38279b1ce688d0dc1c4a89b3"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d7.0.stl",
+          "name": "Collet_d7.0.stl",
+          "bytes": 110884,
+          "sha256": "8ddcd3d20feeaefaa888fa163cf0e1554dc58c33536b7425b3314d25e132b08d"
+        },
+        {
+          "path": "portabrocas-manual/archivos/collet_d75.stl",
+          "name": "collet_d75.stl",
+          "bytes": 280184,
+          "sha256": "bafa42495fd1273122c190f295faf6555ce4690c9c8913547d5c41dfb9ccd0bd"
+        },
+        {
+          "path": "portabrocas-manual/archivos/Collet_d8.0.stl",
+          "name": "Collet_d8.0.stl",
+          "bytes": 163684,
+          "sha256": "c237ca764c2fadaab3c4de9a49d833d77a261e12068ffc22763debbf2edbeab6"
+        },
+        {
+          "path": "portabrocas-manual/archivos/collet_d85.stl",
+          "name": "collet_d85.stl",
+          "bytes": 358284,
+          "sha256": "bf6e47a6d785134388e963526178df7cfd710a718bb5d3bff40158e63f66fd13"
+        },
+        {
+          "path": "portabrocas-manual/archivos/collet_d90.stl",
+          "name": "collet_d90.stl",
+          "bytes": 287484,
+          "sha256": "43cdf14dc2cd6ae4f3a291ab043101cb8e69e542446d24cf2cdd57d8b01e527c"
+        },
+        {
+          "path": "portabrocas-manual/archivos/collet_d95.stl",
+          "name": "collet_d95.stl",
+          "bytes": 329884,
+          "sha256": "745f7475bcd2c1ee030f214bbd5c8f09bf5f45f60be884b36dbede9f5e3cd83e"
+        },
+        {
+          "path": "portabrocas-manual/archivos/ejector.stl",
+          "name": "ejector.stl",
+          "bytes": 266484,
+          "sha256": "301b35efffb19d7d3863620029aa28be0f0c484832c6fee393754ee87dae2b55"
+        },
+        {
+          "path": "portabrocas-manual/archivos/handle.stl",
+          "name": "handle.stl",
+          "bytes": 799684,
+          "sha256": "865363609dd29be981deed34a240a87fc70ba033d0cb72f2f0bf503ac9d28a52"
+        },
+        {
+          "path": "portabrocas-manual/archivos/portabrocas-manual-step.zip",
+          "name": "portabrocas-manual-step.zip",
+          "bytes": 683625,
+          "sha256": "c2fd8cc6fd22d203d3623a5e61c2c605364c30b5928d2bdf5cefe1c93f9ce42f"
+        }
+      ],
+      "images": [
+        {
+          "path": "portabrocas-manual/imagenes/foto-1.jpg",
+          "bytes": 162817,
+          "sha256": "fa6057d856f11f86ea9c3785a88f9e2fedd6a9d679cec3795aad0c479d54e2ff"
+        },
+        {
+          "path": "portabrocas-manual/imagenes/foto-2.jpg",
+          "bytes": 204483,
+          "sha256": "b68d00284a467a8767cd46c9587a9ae8cce6381f9fa8f5fd6934cc18b18bc54a"
+        },
+        {
+          "path": "portabrocas-manual/imagenes/foto-3.jpg",
+          "bytes": 215250,
+          "sha256": "26824b10eeecdee495f233e9fe20b8f1828e8b6fe2b19d936fe4c10e3dcbdd26"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.15,
+      "needs_assembly": true
+    }
+  ]
+}

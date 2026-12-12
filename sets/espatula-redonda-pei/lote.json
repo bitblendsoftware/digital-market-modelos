@@ -1,0 +1,64 @@
+{
+  "id": "espatula-redonda-pei",
+  "title": "Espátula redonda para camas PEI",
+  "source": {
+    "name": "Printables",
+    "author": "BaGooN",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/espatula-redonda-pei/",
+    "licenseCode": "cc-by",
+    "notice": "\"Scraper\" por BaGooN, https://www.printables.com/model/126103-scraper, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "espatula-redonda-pei",
+      "originalTitle": "Scraper",
+      "sourceUrl": "https://www.printables.com/model/126103-scraper",
+      "category": [
+        "mejoras-para-impresoras"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Espátula redonda para camas PEI",
+          "description": "Espátula redonda que sirve en los 360 grados para despegar impresiones finas de camas PEI. Usa menos filamento y tiempo que una espátula plana: 35 minutos y 4 g de PLA. Sin soportes."
+        },
+        "en": {
+          "title": "Round scraper for PEI beds",
+          "description": "A round scraper that works all the way around for lifting thin prints off PEI sheets. Uses less filament and time than a flat scraper: 35 minutes and 4 g of PLA. No supports."
+        }
+      },
+      "files": [
+        {
+          "path": "espatula-redonda-pei/archivos/360Scraper v2.stl",
+          "name": "360Scraper v2.stl",
+          "bytes": 161084,
+          "sha256": "46611fbc212bb7b0d23e816eacf974a814638c1afe4e6555558d42b7fc8e8edd"
+        }
+      ],
+      "images": [
+        {
+          "path": "espatula-redonda-pei/imagenes/foto-1.jpg",
+          "bytes": 1051610,
+          "sha256": "f386558736128157d0966c0be44ed45f3b5900622842e61737104c13b1c28a12"
+        },
+        {
+          "path": "espatula-redonda-pei/imagenes/foto-2.jpg",
+          "bytes": 103556,
+          "sha256": "4d8f053081041ce7e389577d095c836c51e8e90e86fb2b0777328b9f6f7f1aeb"
+        },
+        {
+          "path": "espatula-redonda-pei/imagenes/render-1.png",
+          "bytes": 129520,
+          "sha256": "4be4aa43c696943b1f516cba1552efa9a12da7c435a2545c79bd0cc04a554279"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.15,
+      "print_time_h": 0.6
+    }
+  ]
+}

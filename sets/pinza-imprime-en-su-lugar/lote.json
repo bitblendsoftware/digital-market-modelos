@@ -1,0 +1,70 @@
+{
+  "id": "pinza-imprime-en-su-lugar",
+  "title": "Pinza sargento que se imprime armada",
+  "source": {
+    "name": "Printables",
+    "author": "Radical Maker (@Radical_maker)",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/pinza-imprime-en-su-lugar/",
+    "licenseCode": "cc-by",
+    "notice": "\"Clamp /print in place\" por Radical Maker (@Radical_maker), https://www.printables.com/model/974751-clamp-print-in-place, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "pinza-imprime-en-su-lugar",
+      "originalTitle": "Clamp /print in place",
+      "sourceUrl": "https://www.printables.com/model/974751-clamp-print-in-place",
+      "category": [
+        "herramientas-y-taller",
+        "herramientas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Pinza sargento que se imprime armada",
+          "description": "Pinza de sujeción que sale lista de la impresora, sin ensamblar. El autor recomienda imprimirla en PETG, limar un poco las mordazas y, si el resorte pierde fuerza, calentarlo con un encendedor."
+        },
+        "en": {
+          "title": "Print-in-place clamp",
+          "description": "A clamp that comes off the printer fully assembled. The author recommends PETG, filing the jaws a little, and warming the spring with a lighter if it loses strength."
+        }
+      },
+      "files": [
+        {
+          "path": "pinza-imprime-en-su-lugar/archivos/grampo.stl",
+          "name": "grampo.stl",
+          "bytes": 641784,
+          "sha256": "2b35411d7567cf91a2371f2897aa29899fb51f52d012e9a0adf94bae2ab2d5e9"
+        },
+        {
+          "path": "pinza-imprime-en-su-lugar/archivos/maozinha.stl",
+          "name": "maozinha.stl",
+          "bytes": 82284,
+          "sha256": "f0a89fe1cfc49f48f201e17a47c7f4d623fcb4c89d06f312e705f8c6835d1ca0"
+        }
+      ],
+      "images": [
+        {
+          "path": "pinza-imprime-en-su-lugar/imagenes/foto-1.jpg",
+          "bytes": 723926,
+          "sha256": "2aad5d279bb71aa3a0eca36d5854bf8e3879ac74d589dc47d19ee5eeef61beb5"
+        },
+        {
+          "path": "pinza-imprime-en-su-lugar/imagenes/foto-3.jpg",
+          "bytes": 1120586,
+          "sha256": "1c2e546ee545e6828605707371055a51517b894351d9ffd0f76734d1ccde2ee4"
+        },
+        {
+          "path": "pinza-imprime-en-su-lugar/imagenes/render-1.png",
+          "bytes": 138074,
+          "sha256": "e1700913f9888e83f5e8d13ae0e7762e7c73bac95852f4cbb4c1207060e69c56"
+        }
+      ],
+      "material": "petg",
+      "technology": "fdm",
+      "needs_assembly": false
+    }
+  ]
+}

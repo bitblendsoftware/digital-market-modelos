@@ -1,0 +1,123 @@
+{
+  "id": "soporte-ajustable-pcb",
+  "title": "Soporte ajustable para placas electrónicas",
+  "source": {
+    "name": "Printables",
+    "author": "squinn",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/soporte-ajustable-pcb/",
+    "licenseCode": "cc-by",
+    "notice": "\"Adjustable PCB Holder Tool\" por squinn, https://www.printables.com/model/740037-adjustable-pcb-holder-tool, bajo licencia CC BY 4.0. Archivos sin modificar."
+  },
+  "items": [
+    {
+      "id": "soporte-ajustable-pcb",
+      "originalTitle": "Adjustable PCB Holder Tool",
+      "sourceUrl": "https://www.printables.com/model/740037-adjustable-pcb-holder-tool",
+      "category": [
+        "herramientas-y-taller",
+        "herramientas"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Soporte ajustable para placas electrónicas",
+          "description": "Soporte totalmente imprimible para sujetar placas de hasta 20 cm mientras soldás. Ganó el concurso Soldering Solutions de Printables. Sin soportes ni brim."
+        },
+        "en": {
+          "title": "Adjustable PCB holder",
+          "description": "A fully printable holder for circuit boards up to 20 cm while soldering. Winner of the Printables Soldering Solutions contest. No supports or brim needed."
+        }
+      },
+      "files": [
+        {
+          "path": "soporte-ajustable-pcb/archivos/arm.stl",
+          "name": "arm.stl",
+          "bytes": 244484,
+          "sha256": "f84d2368bab51bd6b71a6dfed40b8ab5c742e321b64e49c59cffc5860e773331"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 175 mm.stl",
+          "name": "Base - 175 mm.stl",
+          "bytes": 97084,
+          "sha256": "89b679f1b777623313c1f188ee9387b05ea4f1424ce4c44ba1c6028b138c37bc"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 190 mm.stl",
+          "name": "Base - 190 mm.stl",
+          "bytes": 94684,
+          "sha256": "52d3b846ea2bbe3d1cd84eed56a97934cc9c98afc45a36e910921eb98769e52b"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 200 mm.stl",
+          "name": "Base - 200 mm.stl",
+          "bytes": 92284,
+          "sha256": "0ad592c425eaf506af955aa72c48f5fa8197322c61d49426862e10588d4de7b3"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 210 mm.stl",
+          "name": "Base - 210 mm.stl",
+          "bytes": 92284,
+          "sha256": "e8652e2d7d532e1e70a24076263e355bc45eea5fff07b6ab510b54965714ccf7"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 220 mm.stl",
+          "name": "Base - 220 mm.stl",
+          "bytes": 92284,
+          "sha256": "209c843621cc73d1193a3b2a59cb1b1d66a27afc9eec44826ab93b4838ce0e1b"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 230 mm.stl",
+          "name": "Base - 230 mm.stl",
+          "bytes": 91084,
+          "sha256": "64f453b6b6a2fb730a89180d9dc9465dfe1f62d12a38740fe1ea031aac61573c"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/Base - 240 mm.stl",
+          "name": "Base - 240 mm.stl",
+          "bytes": 91084,
+          "sha256": "ebb75da5842678894f0beb6b840fab06a5130032c6a68dbc25aae54e2581993b"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/base-knob.stl",
+          "name": "base-knob.stl",
+          "bytes": 638084,
+          "sha256": "02871a1845e892c18237ad1916429fc3e151bab2788fca24ee4c0308d0ab32f0"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/gripper-knob.stl",
+          "name": "gripper-knob.stl",
+          "bytes": 475684,
+          "sha256": "3c5529d66afe0ae1bb662406124f9fc77d3609ac85274d4a00aa95c243dbd5f7"
+        },
+        {
+          "path": "soporte-ajustable-pcb/archivos/gripper.stl",
+          "name": "gripper.stl",
+          "bytes": 128584,
+          "sha256": "5133821b010f0c9e5c4516f9772f44541ebbf1a2ccccdbe692d37f4da3ac8d2d"
+        }
+      ],
+      "images": [
+        {
+          "path": "soporte-ajustable-pcb/imagenes/foto-1.jpg",
+          "bytes": 3386488,
+          "sha256": "2bf7e6131e17992cdfaca5930579a68f7126dfa47b8615a2ee1fb7aa343b679c"
+        },
+        {
+          "path": "soporte-ajustable-pcb/imagenes/foto-2.jpg",
+          "bytes": 2792567,
+          "sha256": "5927c05ec22b15b2eca33f3b491d7dceb8769a3e93f330c99f731cbf533247ca"
+        },
+        {
+          "path": "soporte-ajustable-pcb/imagenes/foto-3.jpg",
+          "bytes": 3160971,
+          "sha256": "f44868521a3adea02a0f5f0283f1c17365ab8d7d04b24ff8b1cf370bc4e02329"
+        }
+      ],
+      "technology": "fdm",
+      "needs_assembly": true
+    }
+  ]
+}

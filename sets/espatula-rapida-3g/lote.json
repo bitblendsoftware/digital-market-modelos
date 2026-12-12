@@ -1,0 +1,63 @@
+{
+  "id": "espatula-rapida-3g",
+  "title": "Espátula rápida para la cama de impresión",
+  "source": {
+    "name": "Printables",
+    "author": "JernejP",
+    "version": "deb5470a40bd39db5d2a93abf20052c909f037f6",
+    "rawBase": "https://raw.githubusercontent.com/bitblendsoftware/digital-market-modelos/deb5470a40bd39db5d2a93abf20052c909f037f6/sets/espatula-rapida-3g/",
+    "licenseCode": "cc0"
+  },
+  "items": [
+    {
+      "id": "espatula-rapida-3g",
+      "originalTitle": "Bed scraper fast print 15min 3g",
+      "sourceUrl": "https://www.printables.com/model/55519-bed-scraper-fast-print-15min-minimal-filament-usag",
+      "category": [
+        "mejoras-para-impresoras"
+      ],
+      "attributes": {
+        "needs_supports": false
+      },
+      "texts": {
+        "es": {
+          "title": "Espátula rápida para la cama de impresión",
+          "description": "Espátula mínima para la cama de la impresora que sale en 13 minutos con unos 4 g de PLA."
+        },
+        "en": {
+          "title": "Fast-print bed scraper",
+          "description": "A minimal printer bed scraper that prints in 13 minutes with about 4 g of PLA."
+        }
+      },
+      "files": [
+        {
+          "path": "espatula-rapida-3g/archivos/scraper.stl",
+          "name": "scraper.stl",
+          "bytes": 62084,
+          "sha256": "e21520f7f21bfa783c2e472dfa2bf175288d968a341a78c3b2546286576a2c8a"
+        }
+      ],
+      "images": [
+        {
+          "path": "espatula-rapida-3g/imagenes/foto-2.jpg",
+          "bytes": 4378887,
+          "sha256": "146b21e6f625efee1635dd3d97af6542656d4cc29bb9dbed2b6916d0a5c7379c"
+        },
+        {
+          "path": "espatula-rapida-3g/imagenes/render-1.png",
+          "bytes": 77760,
+          "sha256": "b6d892c4acc053aee4f6d08291498a2468c95fe01a189d04ec790f68d0196a5f"
+        },
+        {
+          "path": "espatula-rapida-3g/imagenes/render-2.png",
+          "bytes": 51163,
+          "sha256": "78a58c7a350dc25c1836acaefda3aa246616f3d10c0b954853b4cfc8f7172fbf"
+        }
+      ],
+      "material": "pla",
+      "technology": "fdm",
+      "layer_height_mm": 0.3,
+      "print_time_h": 0.2
+    }
+  ]
+}
