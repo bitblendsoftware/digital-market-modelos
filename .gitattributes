@@ -1,0 +1,12 @@
+# Archivos de modelos e imágenes: siempre binarios, sin conversión de fin de línea
+# (si Git los convirtiera en Windows, cambiaría el SHA-256 que valida el importador).
+*.stl  binary
+*.3mf  binary
+*.obj  binary
+*.step binary
+*.stp  binary
+*.scad binary
+*.zip  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
